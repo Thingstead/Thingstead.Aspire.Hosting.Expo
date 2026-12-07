@@ -1,3 +1,10 @@
+## [2.0.2](https://github.com/Thingstead/Thingstead.Aspire.Hosting.Expo/compare/v2.0.1...v2.0.2) (2026-12-07)
+
+
+### Bug Fixes
+
+* point package metadata and consumer feed to Thingstead ([8b33189](https://github.com/Thingstead/Thingstead.Aspire.Hosting.Expo/commit/8b33189f095d986ca14b34ae0eda66fee830ca35))
+
 ## [2.0.1](https://github.com/jwill824/Thingstead.Aspire.Hosting.Expo/compare/v2.0.0...v2.0.1) (2025-12-18)
 
 
