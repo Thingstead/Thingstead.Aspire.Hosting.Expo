@@ -13,8 +13,7 @@
   -->
 
   <packageSources>
-    <!-- Replace OWNER with your GitHub username or organization -->
-    <add key="github" value="https://nuget.pkg.github.com/OWNER/index.json" />
+    <add key="github" value="https://nuget.pkg.github.com/Thingstead/index.json" />
     <add key="nuget.org" value="https://api.nuget.org/v3/index.json" />
   </packageSources>
 
@@ -22,7 +21,7 @@
   <packageSourceMapping>
     <packageSource key="github">
       <!-- Exact package id mapping (case-insensitive) -->
-      <package pattern="Thingstead.Aspire.Hosting.Thingstead" />
+      <package pattern="Thingstead.Aspire.Hosting.Expo" />
     </packageSource>
     <packageSource key="nuget.org">
       <!-- fallback for all other packages -->
